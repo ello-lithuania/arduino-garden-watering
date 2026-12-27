@@ -1,0 +1,10 @@
+GardenWatering	KEYWORD1
+PumpTimer	KEYWORD1
+litres	KEYWORD2
+afterRain	KEYWORD2
+pumpMillis	KEYWORD2
+bedVolume	KEYWORD2
+potVolume	KEYWORD2
+begin	KEYWORD2
+running	KEYWORD2
+stop	KEYWORD2
